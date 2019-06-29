@@ -1,4 +1,4 @@
-Welcome to the JobInformationLink wiki!
+Welcome to the game wiki!
 
 ### Game List
 Divinity Original Sin 2 Map
